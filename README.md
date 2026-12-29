@@ -53,7 +53,7 @@ International Trade · Global Value Chains · Foreign Direct Investment · Indus
 - **이가은** · 홍의 (2026). 수출 품목 다변화는 아세안 지역의 탄소 배출 저감에 기여하는가? *국제상학, 41(2), 19–35*. `KCI`
 - 홍의 · **이가은** (2026). 이란전쟁 뉴스데이터 분석을 통한 국내 공급망 위기 분석. *국제경영리뷰, 30(2), 51–65*. `KCI`
 - **이가은** · 최영준 · 박현용 (2026). 수출주도 성장과 재생에너지 전환이 CO₂ 배출에 미치는 영향: 아세안 지역을 중심으로. *통상정보연구, 28(2), 61–79*. `KCI`
-- 인령 · **이가은** (2026). 글로벌 가치사슬 참여와 노동시장: 한국 노동시장에서 외국인 근로자를 중심으로. *한국콘텐츠학회논문지, 26(6), 1–13*. `KCI`
+- 인령 · **이가은** (2026). 글로벌 가치사슬 참여와 노동시장: 한국 노동시장에서 외국인 근로자를 중심으로. *한국콘텐츠학회논문지, 26(1), 522–534*. `KCI`
 
 **2025**
 
@@ -64,8 +64,8 @@ International Trade · Global Value Chains · Foreign Direct Investment · Indus
 
 **2024**
 
-- **Li, J.**, & Choi, Y. (2024). Diplomatic engagement and economic influence: The interplay of Chinese FDI and high-level visits. *East Asian Economic Review, 28(4), 391–419*. `ESCI`
-- 인령 · 최영준 · **이가은** (2024). 무역기술장벽(TBT)이 한국수출에 미치는 영향: 인도-태평양 경제 프레임워크를 중심으로. *무역학회지, 49(2), 45–60*. `KCI`
+- Choi, Y., & **Li, J.** (2024). Diplomatic engagement and economic influence: The interplay of Chinese OFDI and high-level visits. *East Asian Economic Review, 28(4), 391–419*. `ESCI`
+- 인령 · **이가은** · 최영준 (2024). 무역기술장벽(TBT)이 한국수출에 미치는 영향: 인도-태평양 경제 프레임워크를 중심으로. *무역학회지, 49(2), 45–60*. `KCI`
 
 **2023**
 
@@ -159,4 +159,4 @@ jiaenlee@kw.ac.kr
 
 ---
 
-<sub>Last updated: October 2026 · Full profile at <a href="https://plusen.github.io/">plusen.github.io</a></sub>
+<sub>Last updated: December 2026 · Full profile at <a href="https://plusen.github.io/">plusen.github.io</a></sub>
