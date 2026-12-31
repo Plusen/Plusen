@@ -60,7 +60,7 @@ International Trade · Global Value Chains · Foreign Direct Investment · Indus
 - **Li, J.** (2025). [Can diplomatic activities promote foreign direct investment? Empirical evidence from China.](https://doi.org/10.1108/IJOEM-11-2023-1856) *International Journal of Emerging Markets, 20(11), 4739–4759*. `SSCI`
 - Li, Q., Jeong, E., Lee, S.-K., & **Li, J.** (2025). [Incorporating implicit and explicit feature fusion into hybrid recommendation for improved rating prediction.](https://doi.org/10.3390/electronics14122384) *Electronics, 14(12), 2384*. `SCIE`
 - Jeong, D., Kim, D., Yan, J., & **Li, J.** (2025). Effect of aspect-level emotion expression of online restaurant reviews on perceived helpfulness: An aspect-based sentiment analysis perspective. *SAGE Open, 15(2)*. `SSCI`
-- Lim, H., Shin, J. H., Choi, J., Li, Q., & **Li, J.** (2025). Multi-embedding-based deep learning framework for fake review detection in e-commerce platforms. *Journal of Intelligent Information Systems, 31(4), 125–146*. `KCI`
+- Lim, H., Shin, J. H., Choi, J., Li, Q., & **Li, J.** (2025). Multi-embedding-based deep learning framework for fake review detection in e-commerce platforms. *Journal of Intelligence and Information Systems, 31(4), 125–146*. `KCI`
 
 **2024**
 
